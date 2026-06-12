@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: fruit_trade_system
+
+logging:
+  # 日志文件配置
+  file:
+    name: logs/app.log
+
+  # 日志格式
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n"
+
+  # 核心配置：通过日志级别控制输出
+  level:
+    # 根日志级别设为 OFF，默认不在控制台输出
+    root: WARN
+
+    # ===== 只有这些会在控制台显示 =====
+    com.js.fruit_trade_system.aspect: INFO
+
+    # ===== 其他包的日志只在文件中 =====
+    com.js.fruit_trade_system: INFO
+    com.js.fruit_trade_system.interceptor: INFO
+
+    # HikariCP连接池 - 减少日志
+    com.zaxxer.hikari: WARN
+    com.zaxxer.hikari.pool: WARN
+
+    # Spring框架
+    org.springframework: WARN
+    org.springframework.web: WARN
+
+    # Tomcat
+    org.apache.catalina: WARN
+    org.apache.tomcat: WARN
+
+log:
+  cleanup:
+    enabled: true                    # 是否启用清理
+    max-retries: 3                   # 最大重试次数
+    retry-delay-ms: 200              # 重试间隔（毫秒）
+    force-delete-on-windows: true    # Windows系统是否强制删除

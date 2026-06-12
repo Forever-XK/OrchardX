@@ -1,0 +1,858 @@
+卷 新加卷 的文件夹 PATH 列表
+卷序列号为 B660-56AD
+D:.
+│  .gitignore
+│  .prettierrc.js
+│  App.vue
+│  index.html
+│  list.txt
+│  main.js
+│  manifest.json
+│  package-lock.json
+│  package.json
+│  pages.json
+│  README.md
+│  tsconfig.json
+│  uni.promisify.adaptor.js
+│  uni.scss
+│  
+├─.hbuilderx
+│      launch.json
+│      
+├─apis
+│      auth.ts
+│      cart.ts
+│      fruit.ts
+│      
+├─components
+│  ├─FruitCard
+│  │      FruitCard.vue
+│  │      
+│  └─SearchBox
+│          SearchBox.vue
+│          
+├─node_modules
+│  │  .package-lock.json
+│  │  
+│  ├─asynckit
+│  │  │  bench.js
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  parallel.js
+│  │  │  README.md
+│  │  │  serial.js
+│  │  │  serialOrdered.js
+│  │  │  stream.js
+│  │  │  
+│  │  └─lib
+│  │          abort.js
+│  │          async.js
+│  │          defer.js
+│  │          iterate.js
+│  │          readable_asynckit.js
+│  │          readable_parallel.js
+│  │          readable_serial.js
+│  │          readable_serial_ordered.js
+│  │          state.js
+│  │          streamify.js
+│  │          terminator.js
+│  │          
+│  ├─axios
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  SECURITY.md
+│  │  │  tsconfig.json
+│  │  │  tslint.json
+│  │  │  UPGRADE_GUIDE.md
+│  │  │  
+│  │  ├─dist
+│  │  │      axios.js
+│  │  │      axios.map
+│  │  │      axios.min.js
+│  │  │      axios.min.map
+│  │  │      
+│  │  └─lib
+│  │      │  axios.js
+│  │      │  utils.js
+│  │      │  
+│  │      ├─adapters
+│  │      │      http.js
+│  │      │      README.md
+│  │      │      xhr.js
+│  │      │      
+│  │      ├─cancel
+│  │      │      CanceledError.js
+│  │      │      CancelToken.js
+│  │      │      isCancel.js
+│  │      │      
+│  │      ├─core
+│  │      │      Axios.js
+│  │      │      AxiosError.js
+│  │      │      buildFullPath.js
+│  │      │      dispatchRequest.js
+│  │      │      InterceptorManager.js
+│  │      │      mergeConfig.js
+│  │      │      README.md
+│  │      │      settle.js
+│  │      │      transformData.js
+│  │      │      
+│  │      ├─defaults
+│  │      │  │  index.js
+│  │      │  │  transitional.js
+│  │      │  │  
+│  │      │  └─env
+│  │      │          FormData.js
+│  │      │          
+│  │      ├─env
+│  │      │      data.js
+│  │      │      README.md
+│  │      │      
+│  │      └─helpers
+│  │              bind.js
+│  │              buildURL.js
+│  │              combineURLs.js
+│  │              cookies.js
+│  │              deprecatedMethod.js
+│  │              isAbsoluteURL.js
+│  │              isAxiosError.js
+│  │              isURLSameOrigin.js
+│  │              normalizeHeaderName.js
+│  │              null.js
+│  │              parseHeaders.js
+│  │              parseProtocol.js
+│  │              README.md
+│  │              spread.js
+│  │              toFormData.js
+│  │              validator.js
+│  │              
+│  ├─call-bind-apply-helpers
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  actualApply.d.ts
+│  │  │  actualApply.js
+│  │  │  applyBind.d.ts
+│  │  │  applyBind.js
+│  │  │  CHANGELOG.md
+│  │  │  functionApply.d.ts
+│  │  │  functionApply.js
+│  │  │  functionCall.d.ts
+│  │  │  functionCall.js
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  reflectApply.d.ts
+│  │  │  reflectApply.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─combined-stream
+│  │  │  License
+│  │  │  package.json
+│  │  │  Readme.md
+│  │  │  yarn.lock
+│  │  │  
+│  │  └─lib
+│  │          combined_stream.js
+│  │          
+│  ├─delayed-stream
+│  │  │  .npmignore
+│  │  │  License
+│  │  │  Makefile
+│  │  │  package.json
+│  │  │  Readme.md
+│  │  │  
+│  │  └─lib
+│  │          delayed_stream.js
+│  │          
+│  ├─dunder-proto
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  get.d.ts
+│  │  │  get.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  set.d.ts
+│  │  │  set.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          get.js
+│  │          index.js
+│  │          set.js
+│  │          
+│  ├─es-define-property
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─es-errors
+│  │  │  .eslintrc
+│  │  │  CHANGELOG.md
+│  │  │  eval.d.ts
+│  │  │  eval.js
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  range.d.ts
+│  │  │  range.js
+│  │  │  README.md
+│  │  │  ref.d.ts
+│  │  │  ref.js
+│  │  │  syntax.d.ts
+│  │  │  syntax.js
+│  │  │  tsconfig.json
+│  │  │  type.d.ts
+│  │  │  type.js
+│  │  │  uri.d.ts
+│  │  │  uri.js
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─es-object-atoms
+│  │  │  .eslintrc
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  isObject.d.ts
+│  │  │  isObject.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  RequireObjectCoercible.d.ts
+│  │  │  RequireObjectCoercible.js
+│  │  │  ToObject.d.ts
+│  │  │  ToObject.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─es-set-tostringtag
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  tsconfig.json
+│  │  │  
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─follow-redirects
+│  │      debug.js
+│  │      http.js
+│  │      https.js
+│  │      index.js
+│  │      LICENSE
+│  │      package.json
+│  │      README.md
+│  │      
+│  ├─form-data
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  License
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  
+│  │  └─lib
+│  │          browser.js
+│  │          form_data.js
+│  │          populate.js
+│  │          
+│  ├─function-bind
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  implementation.js
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      SECURITY.md
+│  │  │      
+│  │  └─test
+│  │          .eslintrc
+│  │          index.js
+│  │          
+│  ├─get-intrinsic
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          GetIntrinsic.js
+│  │          
+│  ├─get-proto
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  Object.getPrototypeOf.d.ts
+│  │  │  Object.getPrototypeOf.js
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  Reflect.getPrototypeOf.d.ts
+│  │  │  Reflect.getPrototypeOf.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─gopd
+│  │  │  .eslintrc
+│  │  │  CHANGELOG.md
+│  │  │  gOPD.d.ts
+│  │  │  gOPD.js
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─has-symbols
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  shams.d.ts
+│  │  │  shams.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │      │  index.js
+│  │      │  tests.js
+│  │      │  
+│  │      └─shams
+│  │              core-js.js
+│  │              get-own-property-symbols.js
+│  │              
+│  ├─has-tostringtag
+│  │  │  .eslintrc
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  shams.d.ts
+│  │  │  shams.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  └─test
+│  │      │  index.js
+│  │      │  tests.js
+│  │      │  
+│  │      └─shams
+│  │              core-js.js
+│  │              get-own-property-symbols.js
+│  │              
+│  ├─hasown
+│  │  │  .nycrc
+│  │  │  CHANGELOG.md
+│  │  │  eslint.config.mjs
+│  │  │  index.d.ts
+│  │  │  index.js
+│  │  │  LICENSE
+│  │  │  package.json
+│  │  │  README.md
+│  │  │  tsconfig.json
+│  │  │  
+│  │  └─.github
+│  │          FUNDING.yml
+│  │          
+│  ├─math-intrinsics
+│  │  │  .eslintrc
+│  │  │  abs.d.ts
+│  │  │  abs.js
+│  │  │  CHANGELOG.md
+│  │  │  floor.d.ts
+│  │  │  floor.js
+│  │  │  isFinite.d.ts
+│  │  │  isFinite.js
+│  │  │  isInteger.d.ts
+│  │  │  isInteger.js
+│  │  │  isNaN.d.ts
+│  │  │  isNaN.js
+│  │  │  isNegativeZero.d.ts
+│  │  │  isNegativeZero.js
+│  │  │  LICENSE
+│  │  │  max.d.ts
+│  │  │  max.js
+│  │  │  min.d.ts
+│  │  │  min.js
+│  │  │  mod.d.ts
+│  │  │  mod.js
+│  │  │  package.json
+│  │  │  pow.d.ts
+│  │  │  pow.js
+│  │  │  README.md
+│  │  │  round.d.ts
+│  │  │  round.js
+│  │  │  sign.d.ts
+│  │  │  sign.js
+│  │  │  tsconfig.json
+│  │  │  
+│  │  ├─.github
+│  │  │      FUNDING.yml
+│  │  │      
+│  │  ├─constants
+│  │  │      maxArrayLength.d.ts
+│  │  │      maxArrayLength.js
+│  │  │      maxSafeInteger.d.ts
+│  │  │      maxSafeInteger.js
+│  │  │      maxValue.d.ts
+│  │  │      maxValue.js
+│  │  │      
+│  │  └─test
+│  │          index.js
+│  │          
+│  ├─mime-db
+│  │      db.json
+│  │      HISTORY.md
+│  │      index.js
+│  │      LICENSE
+│  │      package.json
+│  │      README.md
+│  │      
+│  ├─mime-types
+│  │      HISTORY.md
+│  │      index.js
+│  │      LICENSE
+│  │      package.json
+│  │      README.md
+│  │      
+│  └─uniapp-axios-adapter
+│      │  CHANGELOG.md
+│      │  index.d.ts
+│      │  package.json
+│      │  README.md
+│      │  
+│      └─lib
+│              index.cjs.js
+│              index.esm.js
+│              
+├─pages
+│  ├─address
+│  │      address.vue
+│  │      
+│  ├─afterSale
+│  │      afterSale.vue
+│  │      
+│  ├─cart
+│  │      cart.vue
+│  │      
+│  ├─comment
+│  │      comment.vue
+│  │      
+│  ├─coupon
+│  │      coupon.vue
+│  │      
+│  ├─detail
+│  │      detail.vue
+│  │      
+│  ├─favorites
+│  │      favorites.vue
+│  │      
+│  ├─follow
+│  │      follow.vue
+│  │      
+│  ├─home
+│  │  │  home.vue
+│  │  │  
+│  │  └─components
+│  │          CategoryContent.vue
+│  │          HomeContent.vue
+│  │          KnowledgeContent.vue
+│  │          RankingContent.vue
+│  │          
+│  ├─index
+│  │      index.vue
+│  │      
+│  ├─inventory
+│  │      inventory.vue
+│  │      
+│  ├─my
+│  │      my.vue
+│  │      
+│  ├─order
+│  │      order.vue
+│  │      
+│  ├─otherShop
+│  │      otherShop.vue
+│  │      
+│  ├─profile
+│  │      profile.vue
+│  │      
+│  ├─search
+│  │      search.vue
+│  │      
+│  ├─sell
+│  │      sell.vue
+│  │      
+│  └─shop
+│          shop.vue
+│          
+├─static
+│  │  logo.png
+│  │  
+│  ├─fonts
+│  │  │  iconfont.ttf
+│  │  │  
+│  │  └─tabbar
+│  │          home.png
+│  │          
+│  └─imgs
+│          avatarBgi.png
+│          banner1.jpg
+│          banner2.png
+│          banner3.png
+│          logo.png
+│          rank.jpg
+│          
+├─stores
+│      authStore.ts
+│      cartStore.ts
+│      fruitStore.ts
+│      
+├─types
+│      authType.ts
+│      cartType.ts
+│      fruitDetailType.ts
+│      fruitType.ts
+│      
+├─uni_modules
+│  ├─uni-badge
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-badge
+│  │              uni-badge.vue
+│  │              
+│  ├─uni-card
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-card
+│  │              uni-card.vue
+│  │              
+│  ├─uni-easyinput
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-easyinput
+│  │              common.js
+│  │              uni-easyinput.vue
+│  │              
+│  ├─uni-forms
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      ├─uni-forms
+│  │      │      uni-forms.vue
+│  │      │      utils.js
+│  │      │      validate.js
+│  │      │      
+│  │      └─uni-forms-item
+│  │              uni-forms-item.vue
+│  │              
+│  ├─uni-goods-nav
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-goods-nav
+│  │          │  uni-goods-nav.vue
+│  │          │  
+│  │          └─i18n
+│  │                  en.json
+│  │                  index.js
+│  │                  zh-Hans.json
+│  │                  zh-Hant.json
+│  │                  
+│  ├─uni-icons
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-icons
+│  │              uni-icons.uvue
+│  │              uni-icons.vue
+│  │              uniicons.css
+│  │              uniicons.ttf
+│  │              uniicons_file.ts
+│  │              uniicons_file_vue.js
+│  │              
+│  ├─uni-list
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      ├─uni-list
+│  │      │      uni-list.vue
+│  │      │      uni-refresh.vue
+│  │      │      uni-refresh.wxs
+│  │      │      
+│  │      ├─uni-list-ad
+│  │      │      uni-list-ad.vue
+│  │      │      
+│  │      ├─uni-list-chat
+│  │      │      uni-list-chat.scss
+│  │      │      uni-list-chat.vue
+│  │      │      
+│  │      └─uni-list-item
+│  │              uni-list-item.vue
+│  │              
+│  ├─uni-nav-bar
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-nav-bar
+│  │              uni-nav-bar.vue
+│  │              uni-status-bar.vue
+│  │              
+│  ├─uni-number-box
+│  │  │  changelog.md
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  
+│  │  └─components
+│  │      └─uni-number-box
+│  │              uni-number-box.vue
+│  │              
+│  ├─uni-scss
+│  │  │  changelog.md
+│  │  │  index.scss
+│  │  │  package.json
+│  │  │  readme.md
+│  │  │  theme.scss
+│  │  │  variables.scss
+│  │  │  
+│  │  └─styles
+│  │      │  index.scss
+│  │      │  
+│  │      ├─setting
+│  │      │      _border.scss
+│  │      │      _color.scss
+│  │      │      _radius.scss
+│  │      │      _space.scss
+│  │      │      _styles.scss
+│  │      │      _text.scss
+│  │      │      _variables.scss
+│  │      │      
+│  │      └─tools
+│  │              functions.scss
+│  │              
+│  └─uni-segmented-control
+│      │  changelog.md
+│      │  package.json
+│      │  readme.md
+│      │  
+│      └─components
+│          └─uni-segmented-control
+│                  uni-segmented-control.vue
+│                  
+├─unpackage
+│  └─dist
+│      ├─cache
+│      │  └─.vite
+│      │      └─deps
+│      │              axios.js
+│      │              axios.js.map
+│      │              chunk-N7TUN73E.js
+│      │              chunk-N7TUN73E.js.map
+│      │              package.json
+│      │              uniapp-axios-adapter.js
+│      │              uniapp-axios-adapter.js.map
+│      │              _metadata.json
+│      │              
+│      └─dev
+│          ├─.nvue
+│          │      app.css.js
+│          │      app.js
+│          │      
+│          ├─app-plus
+│          │  │  app-config-service.js
+│          │  │  app-config.js
+│          │  │  app-service.js
+│          │  │  app.css
+│          │  │  manifest.json
+│          │  │  uni-app-view.umd.js
+│          │  │  __uniappautomator.js
+│          │  │  __uniappchooselocation.js
+│          │  │  __uniapperror.png
+│          │  │  __uniappopenlocation.js
+│          │  │  __uniapppicker.js
+│          │  │  __uniappquill.js
+│          │  │  __uniappquillimageresize.js
+│          │  │  __uniappscan.js
+│          │  │  __uniappsuccess.png
+│          │  │  __uniappview.html
+│          │  │  
+│          │  ├─assets
+│          │  │      uniicons.32e978a5.ttf
+│          │  │      
+│          │  ├─pages
+│          │  │  ├─address
+│          │  │  │      address.css
+│          │  │  │      
+│          │  │  ├─afterSale
+│          │  │  │      afterSale.css
+│          │  │  │      
+│          │  │  ├─cart
+│          │  │  │      cart.css
+│          │  │  │      
+│          │  │  ├─comment
+│          │  │  │      comment.css
+│          │  │  │      
+│          │  │  ├─coupon
+│          │  │  │      coupon.css
+│          │  │  │      
+│          │  │  ├─detail
+│          │  │  │      detail.css
+│          │  │  │      
+│          │  │  ├─favorites
+│          │  │  │      favorites.css
+│          │  │  │      
+│          │  │  ├─follow
+│          │  │  │      follow.css
+│          │  │  │      
+│          │  │  ├─home
+│          │  │  │      home.css
+│          │  │  │      
+│          │  │  ├─index
+│          │  │  │      index.css
+│          │  │  │      
+│          │  │  ├─inventory
+│          │  │  │      inventory.css
+│          │  │  │      
+│          │  │  ├─my
+│          │  │  │      my.css
+│          │  │  │      
+│          │  │  ├─order
+│          │  │  │      order.css
+│          │  │  │      
+│          │  │  ├─otherShop
+│          │  │  │      otherShop.css
+│          │  │  │      
+│          │  │  ├─profile
+│          │  │  │      profile.css
+│          │  │  │      
+│          │  │  ├─search
+│          │  │  │      search.css
+│          │  │  │      
+│          │  │  └─shop
+│          │  │          shop.css
+│          │  │          
+│          │  └─static
+│          │      │  logo.png
+│          │      │  
+│          │      ├─fonts
+│          │      │  │  iconfont.ttf
+│          │      │  │  
+│          │      │  └─tabbar
+│          │      │          home.png
+│          │      │          
+│          │      └─imgs
+│          │              avatarBgi.png
+│          │              banner1.jpg
+│          │              banner2.png
+│          │              banner3.png
+│          │              logo.png
+│          │              rank.jpg
+│          │              
+│          └─cache
+│              └─.app-plus
+│                  └─tsc
+│                      └─app-android
+│                              .tsbuildInfo
+│                              
+└─utils
+        globalUserId.ts
+        request.ts
+        
